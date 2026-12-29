@@ -1,5 +1,24 @@
 # 💫 About Me:
-BSCS student and passionate Web Developer with practical experience in creating responsive, scalable, and user-centric web applications using HTML, CSS, JavaScript, Bootstrap, and Angular.<br><br>I have hands-on experience working with WordPress and building database-driven applications using ASP.NET Core MVC.<br><br>In parallel with my degree, I am pursuing an Advanced Diploma in Software Engineering from Aptech, where I have strengthened my real-world development and problem-solving skills.<br><br>I enjoy turning ideas into functional applications, exploring new technologies, and continuously improving my development and design skills.
+### Hi, I'm Hassan Misbah 👋
+
+I'm a **Junior Full-Stack Developer specializing in the MERN Stack**, passionate about building scalable, responsive, and user-focused web applications.
+
+I work with **React.js, JavaScript, Node.js, Express.js, MongoDB, PHP, and MySQL**, with hands-on experience in developing RESTful APIs, implementing authentication systems, managing databases, and building complete web application functionality.
+
+I've worked on real-world development projects, including **Nautilus Protein**, a client e-commerce platform built with Laravel, and **HireFlow**, a full-stack job portal developed using the MERN stack.
+
+Currently, I'm pursuing a **Higher Diploma in Software Engineering (HDSE) at Aptech Learning Institute**, where I'm continuously strengthening my software development and problem-solving skills.
+
+**Areas of Interest:**
+- Full-Stack Web Development
+- MERN Stack Development
+- Backend Development & REST APIs
+- Database Design & Management
+- Building Practical, Scalable Applications
+
+I'm always eager to explore new technologies, improve my development skills, and work on projects that solve real-world problems.
+
+📫 **Email:** hassanmisbah.dev@gmail.com
 
 
 ## 🌐 Socials:
